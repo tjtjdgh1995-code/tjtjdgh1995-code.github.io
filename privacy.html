@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="icon" href="icon.png">
+<title>Math Ball Fight 개인정보처리방침</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap">
+<style>
+/* 레이아웃: 좌표평면 모눈 위에 놓인 한 장짜리 문서 (게임 경기장과 같은 바탕) */
+:root {
+  --bg: #f3f5f9; --paper: #ffffff; --ink: #222434; --muted: #5f6378; --line: #dfe3ec; --grid: #e9ecf3; --accent: #0891b2;
+  --font: "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #12131b; --paper: #1b1d28; --ink: #e8e9f1; --muted: #a3a7bb; --line: #2e3142; --grid: #1a1c26; --accent: #22d3ee; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #12131b; --paper: #1b1d28; --ink: #e8e9f1; --muted: #a3a7bb; --line: #2e3142; --grid: #1a1c26; --accent: #22d3ee; color-scheme: dark }
+body {
+  margin: 0;
+  background-color: var(--bg); color: var(--ink); font-family: var(--font); font-size: 16px; line-height: 1.75;
+  background-image: linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+  background-size: 33px 33px; word-break: keep-all;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 32px;
+}
+.doc { max-width: 720px; margin: 0 auto; background: var(--paper); border: 2px solid var(--line); border-radius: 6px;
+  padding: clamp(22px, 5vw, 48px); display: flex; flex-direction: column; gap: 28px; box-sizing: border-box; }
+header { display: flex; flex-direction: column; gap: 6px; border-bottom: 2px solid var(--ink); padding-bottom: 20px; }
+.app { font-size: 13px; font-weight: 700; letter-spacing: 0.08em; color: var(--accent); text-transform: uppercase; }
+h1 { margin: 0; font-size: clamp(26px, 6vw, 34px); font-weight: 900; line-height: 1.25; text-wrap: balance; }
+.meta { margin: 0; color: var(--muted); font-size: 14px; }
+.summary { margin: 0; padding: 16px 18px; border-left: 4px solid var(--accent); background: color-mix(in srgb, var(--accent) 8%, var(--paper)); font-weight: 500; }
+section { display: flex; flex-direction: column; gap: 8px; }
+h2 { margin: 0; font-size: 19px; font-weight: 700; text-wrap: balance; }
+p, li { margin: 0; max-width: 65ch; }
+ul { margin: 0; padding-left: 1.2em; display: flex; flex-direction: column; gap: 4px; }
+code { font-size: 0.92em; padding: 1px 6px; border-radius: 4px; background: var(--bg); border: 1px solid var(--line); }
+.contact { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.mail { font-weight: 700; user-select: all; }
+button { font: inherit; font-size: 14px; font-weight: 700; border: 2px solid var(--line); background: var(--paper); color: var(--ink); border-radius: 999px; padding: 4px 14px; cursor: pointer; }
+button:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.en { border-top: 1px solid var(--line); padding-top: 24px; display: flex; flex-direction: column; gap: 10px; color: var(--muted); font-size: 15px; }
+.en h2 { color: var(--ink); }
+.en h3 { margin: 10px 0 0; font-size: 16px; font-weight: 700; color: var(--ink); }
+a { color: var(--accent); }
+</style>
+<meta name="description" content="Privacy policy of the Android app Math Ball Fight">
+
+</head>
+<body>
+<main class="doc">
+  <header>
+    <span class="app">Math Ball Fight · 수학 볼 파이트</span>
+    <h1>개인정보처리방침</h1>
+    <p class="meta">시행일 2026년 12월 22일 · 적용 대상: 안드로이드 앱 <code>com.mathballfight.game</code> · <a href="#en">English</a></p>
+  </header>
+
+  <p class="summary">이름을 넣지 않고 로그인도 하지 않으면 게임 기록이 휴대폰 밖으로 나가지 않습니다. 이름을 저장하고 생존 모드를 하면 온라인 순위표에 올리기 위해, 구글로 로그인하면 진행 상황을 이어 주기 위해 정보를 서버로 보냅니다. 연락처와 위치 권한은 요청하지 않습니다. 앱은 무료이고, 구글의 광고(AdMob)와 구글 플레이 결제를 씁니다.</p>
+
+  <section>
+    <h2>1. 서버로 보내는 정보</h2>
+    <p><strong>순위표.</strong> 앱에서 이름을 저장한 뒤 생존 모드 한 판을 마치면 아래 정보를 보냅니다.</p>
+    <ul>
+      <li>직접 쓴 이름(16자까지)과 고른 칭호</li>
+      <li>고른 구슬, 버틴 시간, 처치 수, 등록한 시각</li>
+      <li>앱이 만든 무작위 아이디: 순위표에서 같은 사람의 기록을 묶는 데만 쓰며, 광고 아이디나 기기 고유 번호가 아닙니다</li>
+    </ul>
+    <p><strong>구글 로그인(선택).</strong> 프로필 화면에서 구글로 로그인하면 아래 정보를 보냅니다.</p>
+    <ul>
+      <li>구글이 알려 주는 계정 정보: 이메일, 이름, 프로필 사진 주소, 구글 계정 식별 번호 (비밀번호는 받지 않습니다)</li>
+      <li>게임 진행 상황: 재화, 구슬과 꾸미기, 업적과 게임 통계, 프로필, 생존 기록, 위의 무작위 아이디</li>
+      <li>가입한 시각과 마지막으로 로그인·저장한 시각</li>
+    </ul>
+    <p id="ads"><strong>광고.</strong> 앱은 구글의 광고 서비스 AdMob으로 광고를 보여 줍니다. 이때 AdMob이 아래 정보를 휴대폰에서 직접 받아 구글로 보내며, 개발자 서버에는 저장되지 않습니다.</p>
+    <ul>
+      <li>광고 아이디 등 기기 식별 정보, IP 주소(대략적인 지역을 짐작하는 데 쓰일 수 있음)</li>
+      <li>앱을 켠 일, 광고를 보거나 누른 일 같은 이용 기록</li>
+      <li>앱 성능과 오류 같은 진단 정보, 기기 종류와 운영체제</li>
+    </ul>
+    <p><strong>결제.</strong> 앱 안에서 상품을 사면 구글 플레이가 결제를 처리합니다. 개발자는 카드 번호 같은 결제 수단 정보를 받지 않습니다. 앱은 어떤 상품을 샀는지와 구매 확인용 번호만 구글 플레이에서 받아 휴대폰에 저장합니다. 판매자로서 주문 번호, 상품, 금액, 국가 같은 주문 내역을 구글 플레이 관리 화면에서 볼 수 있습니다.</p>
+    <p>서버를 이용할 때 인터넷 접속에 필요한 IP 주소 같은 접속 기록이 서버 운영 회사에 일시적으로 남을 수 있습니다.</p>
+  </section>
+
+  <section>
+    <h2>2. 쓰는 목적과 공개 범위</h2>
+    <p>구글 계정 정보와 진행 상황은 본인을 확인하고, 앱을 지우거나 폰을 바꿔도 이어서 할 수 있게 하는 데만 씁니다. <strong>이메일을 비롯한 구글 계정 정보는 다른 이용자에게 보이지 않습니다.</strong></p>
+    <p>광고 정보는 광고를 보여 주고, 같은 광고가 지나치게 되풀이되지 않게 하고, 부정 클릭을 막고, 광고 성과를 재는 데 쓰입니다. 결제 정보는 산 상품을 주고 복원하고 환불을 처리하는 데만 씁니다.</p>
+    <p>순위표 정보는 온라인 순위표를 보여 주고 조작된 기록을 막는 데만 씁니다. 이름, 칭호, 구슬, 시간은 <strong>앱을 쓰는 누구나 볼 수 있습니다.</strong> 무작위 아이디 원본은 공개하지 않습니다. 이름에는 실명, 학교, 전화번호 같은 개인정보를 쓰지 마세요.</p>
+  </section>
+
+  <section>
+    <h2>3. 휴대폰에 저장되는 정보</h2>
+    <p>언어·화면·소리 설정, 프로필, 재화, 구슬과 꾸미기, 산 상품, 업적, 내 최고 기록, 오늘 광고를 본 횟수는 휴대폰 안에 저장됩니다. 로그인하지 않으면 개발자에게 보내지 않으며, 앱을 삭제하거나 앱 데이터를 지우면 사라집니다. 언어·화면·소리 설정은 로그인해도 보내지 않습니다. 휴대폰의 구글 백업을 켜 두었다면 본인의 구글 계정에 함께 백업될 수 있습니다.</p>
+  </section>
+
+  <section id="delete">
+    <h2>4. 보관 기간과 삭제</h2>
+    <p><strong>계정 삭제.</strong> 앱의 <strong>프로필 → 계정 삭제</strong>를 누르면 구글 계정 정보, 저장된 진행 상황, 그 계정의 순위표 기록이 서버에서 바로 지워지고 되돌릴 수 없습니다. 앱을 지웠다면 아래 문의처로 로그인에 쓴 이메일 주소에서 “Math Ball Fight 계정 삭제”라고 보내 주세요. 확인한 뒤 30일 안에 지웁니다. 계정 정보와 진행 상황은 계정을 삭제할 때까지 보관합니다. 로그아웃만 하면 지워지지 않습니다.</p>
+    <p>순위표 기록은 삭제를 요청하거나 순위표 운영을 마칠 때까지 보관합니다. 앱을 지워도 이미 올라간 기록은 순위표에 남습니다.</p>
+    <p>광고 아이디는 휴대폰 <strong>설정 → Google → 광고</strong>에서 지우거나 새로 만들 수 있습니다. AdMob이 받은 정보와 구글 플레이의 결제 내역은 구글이 정한 기간 동안 구글이 보관합니다.</p>
+    <p>기록을 보거나 고치거나 지우고 싶으면 아래 문의처로 순위표에 나온 이름, 구슬, 시간을 알려 주세요. 확인한 뒤 지체 없이 처리합니다. 앞으로 기록을 보내고 싶지 않으면 앱에서 이름을 지우면 됩니다.</p>
+  </section>
+
+  <section>
+    <h2>5. 처리를 맡기는 곳과 국외 이전</h2>
+    <p>순위표와 진행 상황을 저장하는 서버는 미국 회사 Supabase, Inc.의 서비스를 씁니다. 1번의 정보는 기록을 올리거나 진행 상황을 저장할 때마다 인터넷으로 전송되어 <strong>대한민국 서울</strong>에 있는 이 회사의 서버에 저장됩니다. 보관 기간은 4번과 같습니다. 원하지 않으면 이름을 넣지 않고 로그인하지 않으면 되고, 그래도 순위표 등록과 진행 상황 이어받기를 뺀 모든 기능을 쓸 수 있습니다.</p>
+    <p>구글 로그인 창은 구글이 제공하며, 구글이 다루는 정보에는 <a href="https://policies.google.com/privacy">구글 개인정보처리방침</a>이 적용됩니다.</p>
+    <p>광고(AdMob)와 결제(구글 플레이)는 미국 회사 Google LLC의 서비스이며, 위의 정보가 구글과 그 광고 협력 회사의 여러 나라 서버에서 처리될 수 있습니다. 구글이 정보를 쓰는 방법은 <a href="https://policies.google.com/technologies/partner-sites">구글 파트너 사이트 안내</a>에 있습니다. 유럽 경제 지역, 영국, 스위스처럼 동의가 필요한 곳에서는 광고를 보여 주기 전에 먼저 동의를 묻고, 앱의 <strong>상점 → 광고 개인정보 설정</strong>에서 언제든 바꿀 수 있습니다.</p>
+    <p>그 밖의 회사에 정보를 제공하지 않으며, 따로 분석·오류 보고 도구를 쓰지 않습니다.</p>
+  </section>
+
+  <section>
+    <h2>6. 권한과 보안</h2>
+    <p>순위표, 로그인, 광고, 결제를 위해 인터넷·네트워크 상태 권한과 광고 아이디 권한, 구글 플레이 결제 권한을 씁니다. 카메라, 마이크, 위치, 연락처 권한은 요청하지 않습니다. 정보는 암호화된 연결(HTTPS)로 보내고, 다른 이용자는 남의 진행 상황을 보거나 남의 기록을 고치고 지울 수 없게 막아 두었습니다.</p>
+  </section>
+
+  <section>
+    <h2>7. 아동과 청소년</h2>
+    <p>이 앱은 만 13세 이상을 대상으로 합니다. 모든 광고는 청소년 보호 설정을 켠 채 요청하고, 보호자 지도가 필요한 등급(PG)보다 높은 광고는 받지 않습니다. 미성년자가 결제할 때는 보호자의 동의가 필요하며, 동의 없이 산 상품은 구글 플레이나 아래 문의처로 환불을 요청할 수 있습니다.</p>
+    <p>만 14세 미만이라면 보호자의 동의 없이 이름을 저장하거나 로그인하지 마세요. 이름과 로그인이 없어도 게임을 할 수 있습니다. 보호자가 자녀의 기록이나 계정 삭제를 요청하면 확인한 뒤 지웁니다.</p>
+  </section>
+
+  <section>
+    <h2>8. 방침이 바뀌는 경우</h2>
+    <p>정보를 새로 다루는 기능을 넣을 때는 그 전에 이 페이지를 고치고 앱 업데이트 내용에 함께 알립니다.</p>
+  </section>
+
+  <section>
+    <h2>9. 문의 (개인정보 담당: 개발자)</h2>
+    <div class="contact"><span class="mail" id="mail">tjtjdgh1995@gmail.com</span><button type="button" id="copy">복사</button></div>
+  </section>
+
+  <div class="en" lang="en" id="en">
+    <h2>Privacy Policy (English)</h2>
+    <p>Effective December 22, 2026 · Android app <code>com.mathballfight.game</code></p>
+    <p><strong>In short.</strong> If you never enter a name and never sign in, your game records stay on your phone. If you save a name and play Survival, the app sends that name and your result to a server for the online leaderboard. If you sign in with Google, your progress is saved to the server so you can continue on another phone. We do not request access to your contacts or location. The app is free and uses Google ads (AdMob) and Google Play purchases.</p>
+    <h3>1. What is sent to the server</h3>
+    <p><strong>Leaderboard.</strong> After you have saved a name in the app and finish a Survival run, the app sends:</p>
+    <ul>
+      <li>the name you typed (up to 16 characters) and your chosen title</li>
+      <li>the ball you used, your survival time, number of kills and the time of submission</li>
+      <li>a random ID created by the app, used only to group one player’s records on the leaderboard; it is not an advertising ID or a hardware identifier</li>
+    </ul>
+    <p><strong>Google sign-in (optional).</strong> If you sign in on the Profile screen, the app sends:</p>
+    <ul>
+      <li>account details provided by Google: email, name, profile picture address and Google account ID (we never receive your password)</li>
+      <li>your game progress: coins, balls and cosmetics, achievements and game statistics, profile, survival records and the random ID above</li>
+      <li>when you signed up, last signed in and last saved</li>
+    </ul>
+    <p><strong>Ads.</strong> The app shows ads through Google AdMob. AdMob collects the following directly from your phone and sends it to Google; it is not stored on our server:</p>
+    <ul>
+      <li>device identifiers such as the advertising ID, and your IP address (which may be used to estimate your general location)</li>
+      <li>interactions such as opening the app and viewing or tapping ads</li>
+      <li>diagnostics such as app performance and errors, device type and operating system</li>
+    </ul>
+    <p><strong>Purchases.</strong> Google Play processes in-app purchases. We never receive your card number or other payment details. The app only receives which product you bought and a purchase token from Google Play, and keeps them on your phone. As the seller, we can see order details such as order number, product, amount and country in Google Play’s developer console.</p>
+    <p>When the app contacts the server, connection data such as your IP address may be kept temporarily in the server provider’s logs.</p>
+    <h3>2. Why, and who can see it</h3>
+    <p>Google account details and progress are used only to identify you and to let you continue after reinstalling the app or changing phones. <strong>Your email and other Google account details are never shown to other players.</strong></p>
+    <p>Ad data is used to show ads, limit repetition, prevent invalid clicks and measure ad performance. Purchase data is used only to deliver, restore and refund what you bought.</p>
+    <p>Leaderboard data is used only to show the leaderboard and to prevent fake records. Your name, title, ball and time are <strong>visible to everyone who uses the app</strong>. The original random ID is not shown. Please do not use your real name, school or phone number.</p>
+    <h3>3. What stays on your phone</h3>
+    <p>Language, display and sound settings, your profile, coins, balls and cosmetics, products you bought, achievements, personal bests and how many ads you watched today are stored on your phone. Unless you sign in, they are not sent to the developer and are removed when you uninstall the app or clear its data. Language, display and sound settings are never sent, even when you are signed in. If Google backup is turned on, they may be backed up to your own Google account.</p>
+    <h3>4. Retention and deletion</h3>
+    <p><strong>Deleting your account.</strong> Tap <strong>Profile → Delete account</strong> in the app. Your Google account details, saved progress and that account’s leaderboard records are erased from the server immediately and cannot be restored. If you no longer have the app, email us from the address you signed in with and write “Delete my Math Ball Fight account”; we will verify and delete it within 30 days. Account details and progress are kept until you delete the account. Signing out does not delete them.</p>
+    <p>You can delete or reset your advertising ID in your phone’s <strong>Settings → Google → Ads</strong>. Google keeps data received by AdMob and Google Play purchase records for the periods it sets.</p>
+    <p>Leaderboard records are kept until you ask for deletion or the leaderboard is shut down. Uninstalling the app does not remove records already submitted. To access, correct or delete a record, email us the name, ball and time shown on the leaderboard; we will verify and handle it without undue delay. To stop sending records, clear your name in the app.</p>
+    <h3>5. Service provider and international transfer</h3>
+    <p>The leaderboard and saved progress run on Supabase, Inc. (USA), which stores the data in section 1 on our behalf. Each time you submit a record or your progress is saved, the data is sent over the internet to a server in <strong>Seoul, South Korea</strong>. If you do not want this, do not enter a name or sign in; everything except leaderboard submission and continuing on another phone still works. The Google sign-in window is provided by Google and covered by the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+    <p>Ads (AdMob) and purchases (Google Play) are provided by Google LLC (USA), and the data above may be processed by Google and its advertising partners on servers in several countries. See <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>. Where consent is required, such as the European Economic Area, the UK and Switzerland, we ask before showing ads, and you can change your choice at any time under <strong>Shop → Ad privacy choices</strong>. We do not share your data with anyone else, and we use no separate analytics or crash-reporting tools.</p>
+    <h3>6. Permissions and security</h3>
+    <p>The app uses the internet and network state permissions, the advertising ID permission and the Google Play billing permission for the leaderboard, sign-in, ads and purchases. It does not request camera, microphone, location or contacts access. Data is sent over an encrypted connection (HTTPS), and players cannot see each other’s saved progress or edit or delete each other’s records.</p>
+    <h3>7. Children</h3>
+    <p>The app is intended for people aged 13 and over. Every ad request uses Google’s teen protection setting, and we do not accept ads rated above PG. Minors need a parent’s or guardian’s permission to buy anything; purchases made without it can be refunded through Google Play or by contacting us.</p>
+    <p>If you are under 14 (or under the age of digital consent in your country), do not save a name or sign in without a parent’s or guardian’s permission. The game is playable without either. Parents and guardians can ask us to delete a child’s record or account.</p>
+    <h3>8. Changes</h3>
+    <p>Before adding any feature that handles new data, we will update this page and mention it in the app’s release notes.</p>
+    <h3>9. Contact</h3>
+    <p>tjtjdgh1995@gmail.com</p>
+  </div>
+</main>
+
+<script>
+document.getElementById('copy').addEventListener('click', async (e) => {
+  const b = e.currentTarget, t = document.getElementById('mail').textContent;
+  try { await navigator.clipboard.writeText(t); b.textContent = '복사됨'; }
+  catch (err) { const r = document.createRange(); r.selectNodeContents(document.getElementById('mail')); const s = getSelection(); s.removeAllRanges(); s.addRange(r); b.textContent = '선택됨'; }
+  setTimeout(() => { b.textContent = '복사'; }, 1500);
+});
+</script>
+</body></html>
